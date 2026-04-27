@@ -1,0 +1,542 @@
+[
+    {
+        "SKU": "PHONE-IP15-128",
+        "name": "iPhone 15 Pro 128GB",
+        "description": "Latest iPhone with A17 Pro chip, titanium design, and advanced camera system",
+        "cost_price": 4999.99,
+        "quantity": 25,
+        "user_id": 2,
+        "inventory_id": 1
+    },
+    {
+        "SKU": "PHONE-IP15-256",
+        "name": "iPhone 15 Pro 256GB",
+        "description": "iPhone 15 Pro with larger storage and titanium blue color",
+        "cost_price": 5499.99,
+        "quantity": 20,
+        "user_id": 2,
+        "inventory_id": 2
+    },
+    {
+        "SKU": "PHONE-IP15-512",
+        "name": "iPhone 15 Pro Max 512GB",
+        "description": "Top-tier iPhone with ProMotion display and 5x optical zoom",
+        "cost_price": 6999.99,
+        "quantity": 15,
+        "user_id": 4,
+        "inventory_id": 3
+    },
+    {
+        "SKU": "PHONE-IP14-128",
+        "name": "iPhone 14 128GB",
+        "description": "Previous generation iPhone with excellent performance",
+        "cost_price": 3499.99,
+        "quantity": 35,
+        "user_id": 2,
+        "inventory_id": 4
+    },
+    {
+        "SKU": "PHONE-SAM-S24",
+        "name": "Samsung Galaxy S24 Ultra",
+        "description": "Flagship Android phone with S Pen, 200MP camera, and AI features",
+        "cost_price": 4499.99,
+        "quantity": 30,
+        "user_id": 2,
+        "inventory_id": 5
+    },
+    {
+        "SKU": "PHONE-SAM-S24-PLUS",
+        "name": "Samsung Galaxy S24 Plus",
+        "description": "Mid-tier flagship with large AMOLED display",
+        "cost_price": 3999.99,
+        "quantity": 28,
+        "user_id": 4,
+        "inventory_id": 6
+    },
+    {
+        "SKU": "PHONE-SAM-S23",
+        "name": "Samsung Galaxy S23",
+        "description": "Previous flagship with Snapdragon 8 Gen 2",
+        "cost_price": 2999.99,
+        "quantity": 40,
+        "user_id": 2,
+        "inventory_id": 7
+    },
+    {
+        "SKU": "PHONE-SAM-A54",
+        "name": "Samsung Galaxy A54",
+        "description": "Mid-range phone with excellent camera and battery",
+        "cost_price": 1799.99,
+        "quantity": 55,
+        "user_id": 4,
+        "inventory_id": 8
+    },
+    {
+        "SKU": "PHONE-XIA-14",
+        "name": "Xiaomi 14 Pro",
+        "description": "High-performance phone with Leica camera and fast charging",
+        "cost_price": 2999.99,
+        "quantity": 40,
+        "user_id": 2,
+        "inventory_id": 9
+    },
+    {
+        "SKU": "PHONE-XIA-13T",
+        "name": "Xiaomi 13T Pro",
+        "description": "Affordable flagship with MediaTek Dimensity chip",
+        "cost_price": 2499.99,
+        "quantity": 45,
+        "user_id": 4,
+        "inventory_id": 10
+    },
+    {
+        "SKU": "PHONE-XIA-REDMI",
+        "name": "Xiaomi Redmi Note 13 Pro",
+        "description": "Budget phone with 200MP camera",
+        "cost_price": 1299.99,
+        "quantity": 65,
+        "user_id": 2,
+        "inventory_id": 11
+    },
+    {
+        "SKU": "PHONE-OPP-FIND",
+        "name": "OPPO Find X7 Ultra",
+        "description": "Premium phone with quad camera system and ColorOS",
+        "cost_price": 3499.99,
+        "quantity": 20,
+        "user_id": 2,
+        "inventory_id": 12
+    },
+    {
+        "SKU": "PHONE-OPP-RENO",
+        "name": "OPPO Reno 11 Pro",
+        "description": "Mid-range with portrait photography focus",
+        "cost_price": 1999.99,
+        "quantity": 38,
+        "user_id": 4,
+        "inventory_id": 13
+    },
+    {
+        "SKU": "PHONE-GOO-PIX8",
+        "name": "Google Pixel 8 Pro",
+        "description": "Pure Android experience with advanced AI and photography",
+        "cost_price": 3999.99,
+        "quantity": 18,
+        "user_id": 2,
+        "inventory_id": 14
+    },
+    {
+        "SKU": "PHONE-GOO-PIX8A",
+        "name": "Google Pixel 8a",
+        "description": "Affordable Pixel with Tensor G3 chip",
+        "cost_price": 2299.99,
+        "quantity": 30,
+        "user_id": 4,
+        "inventory_id": 15
+    },
+    {
+        "SKU": "PHONE-ONE-12",
+        "name": "OnePlus 12",
+        "description": "Flagship killer with Hasselblad camera",
+        "cost_price": 3299.99,
+        "quantity": 25,
+        "user_id": 2,
+        "inventory_id": 16
+    },
+    {
+        "SKU": "PHONE-ONE-NORD",
+        "name": "OnePlus Nord 3",
+        "description": "Mid-range with flagship features",
+        "cost_price": 1899.99,
+        "quantity": 42,
+        "user_id": 4,
+        "inventory_id": 17
+    },
+    {
+        "SKU": "CASE-IP15-SIL",
+        "name": "iPhone 15 Silicone Case",
+        "description": "Premium silicone protective case with MagSafe support",
+        "cost_price": 199.99,
+        "quantity": 100,
+        "user_id": 2,
+        "inventory_id": 18
+    },
+    {
+        "SKU": "CASE-IP15-LEATHER",
+        "name": "iPhone 15 Leather Case",
+        "description": "Genuine leather case with elegant design",
+        "cost_price": 299.99,
+        "quantity": 75,
+        "user_id": 4,
+        "inventory_id": 19
+    },
+    {
+        "SKU": "CASE-SAM-CLEAR",
+        "name": "Samsung Clear Case",
+        "description": "Transparent protective case for Galaxy S24 series",
+        "cost_price": 149.99,
+        "quantity": 80,
+        "user_id": 2,
+        "inventory_id": 20
+    },
+    {
+        "SKU": "CASE-SAM-TOUGH",
+        "name": "Samsung Tough Armor Case",
+        "description": "Military-grade protection case",
+        "cost_price": 249.99,
+        "quantity": 60,
+        "user_id": 4,
+        "inventory_id": 21
+    },
+    {
+        "SKU": "CASE-UNIVERSAL-FLIP",
+        "name": "Universal Flip Wallet Case",
+        "description": "Wallet case with card slots",
+        "cost_price": 179.99,
+        "quantity": 90,
+        "user_id": 2,
+        "inventory_id": 22
+    },
+    {
+        "SKU": "SCREEN-TEMP-UNI",
+        "name": "Tempered Glass Screen Protector",
+        "description": "9H hardness universal screen protector",
+        "cost_price": 49.99,
+        "quantity": 200,
+        "user_id": 2,
+        "inventory_id": 23
+    },
+    {
+        "SKU": "SCREEN-PRIV-FILTER",
+        "name": "Privacy Screen Protector",
+        "description": "Anti-spy tempered glass protector",
+        "cost_price": 79.99,
+        "quantity": 150,
+        "user_id": 4,
+        "inventory_id": 24
+    },
+    {
+        "SKU": "CHARGE-USBC-65W",
+        "name": "USB-C Fast Charger 65W",
+        "description": "GaN technology fast charger with USB-C cable",
+        "cost_price": 149.99,
+        "quantity": 75,
+        "user_id": 2,
+        "inventory_id": 25
+    },
+    {
+        "SKU": "CHARGE-USBC-100W",
+        "name": "USB-C Super Fast Charger 100W",
+        "description": "High-power charger for laptops and phones",
+        "cost_price": 249.99,
+        "quantity": 50,
+        "user_id": 4,
+        "inventory_id": 26
+    },
+    {
+        "SKU": "CHARGE-WIRELESS",
+        "name": "Wireless Charging Pad 15W",
+        "description": "Qi-certified wireless charger for all compatible devices",
+        "cost_price": 99.99,
+        "quantity": 60,
+        "user_id": 2,
+        "inventory_id": 27
+    },
+    {
+        "SKU": "CHARGE-3IN1",
+        "name": "3-in-1 Wireless Charging Station",
+        "description": "Charge phone, watch, and earbuds simultaneously",
+        "cost_price": 299.99,
+        "quantity": 40,
+        "user_id": 4,
+        "inventory_id": 28
+    },
+    {
+        "SKU": "CHARGE-CAR-MOUNT",
+        "name": "Car Wireless Charger Mount",
+        "description": "MagSafe car charger with auto-clamping",
+        "cost_price": 179.99,
+        "quantity": 55,
+        "user_id": 2,
+        "inventory_id": 29
+    },
+    {
+        "SKU": "EARBUDS-APPLE-PRO",
+        "name": "AirPods Pro 2nd Gen",
+        "description": "Active noise cancellation with adaptive transparency",
+        "cost_price": 1099.99,
+        "quantity": 45,
+        "user_id": 2,
+        "inventory_id": 30
+    },
+    {
+        "SKU": "EARBUDS-APPLE-3",
+        "name": "AirPods 3rd Gen",
+        "description": "Spatial audio with affordable price",
+        "cost_price": 799.99,
+        "quantity": 60,
+        "user_id": 4,
+        "inventory_id": 31
+    },
+    {
+        "SKU": "EARBUDS-SAM-BUDS",
+        "name": "Samsung Galaxy Buds 2 Pro",
+        "description": "Premium wireless earbuds with ANC and 360 audio",
+        "cost_price": 899.99,
+        "quantity": 50,
+        "user_id": 2,
+        "inventory_id": 32
+    },
+    {
+        "SKU": "EARBUDS-SAM-FE",
+        "name": "Samsung Galaxy Buds FE",
+        "description": "Budget-friendly earbuds with good sound",
+        "cost_price": 399.99,
+        "quantity": 70,
+        "user_id": 4,
+        "inventory_id": 33
+    },
+    {
+        "SKU": "EARBUDS-XIA-BUDS",
+        "name": "Xiaomi Buds 4 Pro",
+        "description": "Hi-Res audio earbuds with dual driver system",
+        "cost_price": 499.99,
+        "quantity": 65,
+        "user_id": 2,
+        "inventory_id": 34
+    },
+    {
+        "SKU": "EARBUDS-SONY-WF",
+        "name": "Sony WF-1000XM5",
+        "description": "Industry-leading noise canceling earbuds",
+        "cost_price": 1299.99,
+        "quantity": 35,
+        "user_id": 4,
+        "inventory_id": 35
+    },
+    {
+        "SKU": "CABLE-USBC-2M",
+        "name": "USB-C Cable 2M Braided",
+        "description": "Durable braided USB-C to USB-C cable",
+        "cost_price": 79.99,
+        "quantity": 150,
+        "user_id": 2,
+        "inventory_id": 36
+    },
+    {
+        "SKU": "CABLE-USBC-5M",
+        "name": "USB-C Cable 5M Extra Long",
+        "description": "Extended length for convenience",
+        "cost_price": 129.99,
+        "quantity": 100,
+        "user_id": 4,
+        "inventory_id": 37
+    },
+    {
+        "SKU": "CABLE-LIGHT-1M",
+        "name": "Lightning Cable 1M",
+        "description": "MFi certified Lightning to USB-C cable",
+        "cost_price": 89.99,
+        "quantity": 120,
+        "user_id": 2,
+        "inventory_id": 38
+    },
+    {
+        "SKU": "CABLE-LIGHT-3M",
+        "name": "Lightning Cable 3M Long",
+        "description": "Extended MFi certified cable",
+        "cost_price": 139.99,
+        "quantity": 90,
+        "user_id": 4,
+        "inventory_id": 39
+    },
+    {
+        "SKU": "CABLE-3IN1",
+        "name": "3-in-1 Multi Cable",
+        "description": "USB-C, Lightning, and Micro-USB in one",
+        "cost_price": 99.99,
+        "quantity": 110,
+        "user_id": 2,
+        "inventory_id": 40
+    },
+    {
+        "SKU": "POWERBANK-20K",
+        "name": "Power Bank 20,000mAh",
+        "description": "High-capacity portable charger with dual USB ports",
+        "cost_price": 299.99,
+        "quantity": 55,
+        "user_id": 2,
+        "inventory_id": 41
+    },
+    {
+        "SKU": "POWERBANK-30K",
+        "name": "Power Bank 30,000mAh Ultra",
+        "description": "Massive capacity for extended trips",
+        "cost_price": 449.99,
+        "quantity": 40,
+        "user_id": 4,
+        "inventory_id": 42
+    },
+    {
+        "SKU": "POWERBANK-10K-SLIM",
+        "name": "Slim Power Bank 10,000mAh",
+        "description": "Ultra-slim portable charger with fast charging",
+        "cost_price": 199.99,
+        "quantity": 70,
+        "user_id": 2,
+        "inventory_id": 43
+    },
+    {
+        "SKU": "POWERBANK-5K-MINI",
+        "name": "Mini Power Bank 5,000mAh",
+        "description": "Pocket-sized emergency charger",
+        "cost_price": 129.99,
+        "quantity": 95,
+        "user_id": 4,
+        "inventory_id": 44
+    },
+    {
+        "SKU": "HOLDER-CAR-MAG",
+        "name": "Magnetic Car Phone Holder",
+        "description": "MagSafe compatible car mount with adjustable arm",
+        "cost_price": 129.99,
+        "quantity": 40,
+        "user_id": 2,
+        "inventory_id": 45
+    },
+    {
+        "SKU": "HOLDER-CAR-VENT",
+        "name": "Air Vent Phone Mount",
+        "description": "Clip-on vent mount for any phone",
+        "cost_price": 79.99,
+        "quantity": 65,
+        "user_id": 4,
+        "inventory_id": 46
+    },
+    {
+        "SKU": "HOLDER-DESK-STAND",
+        "name": "Adjustable Desk Phone Stand",
+        "description": "Aluminum desk stand with multi-angle adjustment",
+        "cost_price": 159.99,
+        "quantity": 35,
+        "user_id": 2,
+        "inventory_id": 47
+    },
+    {
+        "SKU": "HOLDER-BIKE-MOUNT",
+        "name": "Bike Phone Mount",
+        "description": "Secure bike mount with 360\u00b0 rotation",
+        "cost_price": 99.99,
+        "quantity": 48,
+        "user_id": 4,
+        "inventory_id": 48
+    },
+    {
+        "SKU": "WATCH-APPLE-S9",
+        "name": "Apple Watch Series 9",
+        "description": "Advanced health tracking with always-on display",
+        "cost_price": 1899.99,
+        "quantity": 22,
+        "user_id": 2,
+        "inventory_id": 49
+    },
+    {
+        "SKU": "WATCH-APPLE-SE",
+        "name": "Apple Watch SE 2nd Gen",
+        "description": "Affordable Apple Watch with essential features",
+        "cost_price": 1199.99,
+        "quantity": 35,
+        "user_id": 4,
+        "inventory_id": 50
+    },
+    {
+        "SKU": "WATCH-SAM-WATCH6",
+        "name": "Samsung Galaxy Watch 6",
+        "description": "Fitness tracker with body composition analysis",
+        "cost_price": 1499.99,
+        "quantity": 28,
+        "user_id": 2,
+        "inventory_id": 51
+    },
+    {
+        "SKU": "WATCH-SAM-FIT",
+        "name": "Samsung Galaxy Fit 3",
+        "description": "Budget fitness band with AMOLED display",
+        "cost_price": 399.99,
+        "quantity": 50,
+        "user_id": 4,
+        "inventory_id": 52
+    },
+    {
+        "SKU": "HEADPHONE-SONY-XM5",
+        "name": "Sony WH-1000XM5",
+        "description": "Industry-leading noise canceling over-ear headphones",
+        "cost_price": 1699.99,
+        "quantity": 15,
+        "user_id": 2,
+        "inventory_id": 53
+    },
+    {
+        "SKU": "HEADPHONE-SONY-XM4",
+        "name": "Sony WH-1000XM4",
+        "description": "Previous gen flagship with excellent value",
+        "cost_price": 1299.99,
+        "quantity": 25,
+        "user_id": 4,
+        "inventory_id": 54
+    },
+    {
+        "SKU": "HEADPHONE-BOSE-QC",
+        "name": "Bose QuietComfort Ultra",
+        "description": "Premium noise canceling headphones with spatial audio",
+        "cost_price": 1799.99,
+        "quantity": 12,
+        "user_id": 2,
+        "inventory_id": 55
+    },
+    {
+        "SKU": "HEADPHONE-JBL-TUNE",
+        "name": "JBL Tune 770NC",
+        "description": "Budget ANC headphones with long battery",
+        "cost_price": 599.99,
+        "quantity": 45,
+        "user_id": 4,
+        "inventory_id": 56
+    },
+    {
+        "SKU": "SPEAKER-JBL-FLIP6",
+        "name": "JBL Flip 6 Bluetooth Speaker",
+        "description": "Portable waterproof speaker with powerful bass",
+        "cost_price": 549.99,
+        "quantity": 45,
+        "user_id": 2,
+        "inventory_id": 57
+    },
+    {
+        "SKU": "SPEAKER-JBL-CHARGE",
+        "name": "JBL Charge 5",
+        "description": "Powerful speaker with power bank function",
+        "cost_price": 799.99,
+        "quantity": 38,
+        "user_id": 4,
+        "inventory_id": 58
+    },
+    {
+        "SKU": "SPEAKER-BOSE-MINI",
+        "name": "Bose SoundLink Mini",
+        "description": "Compact Bluetooth speaker with rich sound",
+        "cost_price": 699.99,
+        "quantity": 38,
+        "user_id": 2,
+        "inventory_id": 59
+    },
+    {
+        "SKU": "SPEAKER-SONY-XB",
+        "name": "Sony SRS-XB43 Extra Bass",
+        "description": "Party speaker with LED lights",
+        "cost_price": 899.99,
+        "quantity": 30,
+        "user_id": 4,
+        "inventory_id": 60
+    }
+]

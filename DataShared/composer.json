@@ -1,0 +1,22 @@
+{
+    "name": "youssef/data-shared",
+    "description": "this is a shared package to have shared logic of models",
+    "type": "library",
+    "require": {
+        "php": ">=8.4.0",
+        "laravel/framework": "^13.0"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Youssef Sayed",
+            "email": "youssefsayed@example.com"
+        }
+    ],
+    "minimum-stability": "dev"
+}

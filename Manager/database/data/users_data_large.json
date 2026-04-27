@@ -1,0 +1,602 @@
+[
+  {
+    "name": "Ahmed Mohamed",
+    "email": "ahmed.sales@ministore.com",
+    "phone": "+201234567890",
+    "role": "Sales-manager",
+    "password": "password123",
+    "email_verified_at": "2024-01-15 10:30:00"
+  },
+  {
+    "name": "Sarah Ali",
+    "email": "sarah.inventory@ministore.com",
+    "phone": "+201234567891",
+    "role": "inventory-manager",
+    "password": "password123",
+    "email_verified_at": "2024-01-15 10:30:00"
+  },
+  {
+    "name": "Omar Hassan",
+    "email": "omar.sales@ministore.com",
+    "phone": "+201234567892",
+    "role": "Sales-manager",
+    "password": "password123",
+    "email_verified_at": "2024-01-16 11:00:00"
+  },
+  {
+    "name": "Fatima Khalil",
+    "email": "fatima.inventory@ministore.com",
+    "phone": "+201234567893",
+    "role": "inventory-manager",
+    "password": "password123",
+    "email_verified_at": "2024-01-16 11:30:00"
+  },
+  {
+    "name": "Fatima Hassan",
+    "email": "fatima@example.com",
+    "phone": "+201111111111",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-02-01 14:20:00"
+  },
+  {
+    "name": "Omar Khalil",
+    "email": "omar@example.com",
+    "phone": "+201222222222",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-02-05 09:15:00"
+  },
+  {
+    "name": "Mona Abdel Rahman",
+    "email": "mona@example.com",
+    "phone": "+201333333333",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-02-10 16:45:00"
+  },
+  {
+    "name": "Youssef Ibrahim",
+    "email": "youssef@example.com",
+    "phone": "+201444444444",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-02-15 11:30:00"
+  },
+  {
+    "name": "Layla Mahmoud",
+    "email": "layla@example.com",
+    "phone": "+201555555555",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-02-20 13:00:00"
+  },
+  {
+    "name": "Khaled Mostafa",
+    "email": "khaled@example.com",
+    "phone": "+201666666666",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-03-01 10:00:00"
+  },
+  {
+    "name": "Nour El-Din",
+    "email": "nour@example.com",
+    "phone": "+201777777777",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-03-05 15:30:00"
+  },
+  {
+    "name": "Heba Sayed",
+    "email": "heba@example.com",
+    "phone": "+201888888888",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-03-10 12:15:00"
+  },
+  {
+    "name": "Ali Ahmed",
+    "email": "ali.ahmed@example.com",
+    "phone": "+201111222333",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-03-12 09:30:00"
+  },
+  {
+    "name": "Mariam Salah",
+    "email": "mariam.salah@example.com",
+    "phone": "+201222333444",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-03-14 14:45:00"
+  },
+  {
+    "name": "Hassan Mahmoud",
+    "email": "hassan.m@example.com",
+    "phone": "+201333444555",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-03-16 11:20:00"
+  },
+  {
+    "name": "Amira Youssef",
+    "email": "amira.y@example.com",
+    "phone": "+201444555666",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-03-18 16:00:00"
+  },
+  {
+    "name": "Mohamed Tarek",
+    "email": "mohamed.tarek@example.com",
+    "phone": "+201555666777",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-03-20 10:30:00"
+  },
+  {
+    "name": "Rania Khaled",
+    "email": "rania.k@example.com",
+    "phone": "+201666777888",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-03-22 13:15:00"
+  },
+  {
+    "name": "Tamer Sami",
+    "email": "tamer.s@example.com",
+    "phone": "+201777888999",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-03-24 15:45:00"
+  },
+  {
+    "name": "Dina Nabil",
+    "email": "dina.nabil@example.com",
+    "phone": "+201888999000",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-03-26 12:00:00"
+  },
+  {
+    "name": "Karim Hosny",
+    "email": "karim.hosny@example.com",
+    "phone": "+201999000111",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-03-28 09:45:00"
+  },
+  {
+    "name": "Salma Adel",
+    "email": "salma.adel@example.com",
+    "phone": "+201000111222",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-03-30 14:30:00"
+  },
+  {
+    "name": "Sherif Gamal",
+    "email": "sherif.gamal@example.com",
+    "phone": "+201111222333",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-04-01 11:00:00"
+  },
+  {
+    "name": "Yasmine Fouad",
+    "email": "yasmine.f@example.com",
+    "phone": "+201222333444",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-04-03 16:20:00"
+  },
+  {
+    "name": "Mahmoud Essam",
+    "email": "mahmoud.essam@example.com",
+    "phone": "+201333444555",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-04-05 10:15:00"
+  },
+  {
+    "name": "Noha Samir",
+    "email": "noha.samir@example.com",
+    "phone": "+201444555666",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-04-07 13:40:00"
+  },
+  {
+    "name": "Ibrahim Fathy",
+    "email": "ibrahim.fathy@example.com",
+    "phone": "+201555666777",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-04-09 15:10:00"
+  },
+  {
+    "name": "Aya Mostafa",
+    "email": "aya.mostafa@example.com",
+    "phone": "+201666777888",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-04-11 12:25:00"
+  },
+  {
+    "name": "Waleed Ashraf",
+    "email": "waleed.ashraf@example.com",
+    "phone": "+201777888999",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-04-13 09:50:00"
+  },
+  {
+    "name": "Maha Zaki",
+    "email": "maha.zaki@example.com",
+    "phone": "+201888999000",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-04-15 14:05:00"
+  },
+  {
+    "name": "Basel Magdy",
+    "email": "basel.magdy@example.com",
+    "phone": "+201999000111",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-01-20 10:30:00"
+  },
+  {
+    "name": "Hanan Sabry",
+    "email": "hanan.sabry@example.com",
+    "phone": "+201000111222",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-01-22 11:45:00"
+  },
+  {
+    "name": "Adel Ramadan",
+    "email": "adel.ramadan@example.com",
+    "phone": "+201111222334",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-01-24 14:20:00"
+  },
+  {
+    "name": "Eman Sherif",
+    "email": "eman.sherif@example.com",
+    "phone": "+201222333445",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-01-26 16:00:00"
+  },
+  {
+    "name": "Samy Hossam",
+    "email": "samy.hossam@example.com",
+    "phone": "+201333444556",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-01-28 09:30:00"
+  },
+  {
+    "name": "Nagwa Taha",
+    "email": "nagwa.taha@example.com",
+    "phone": "+201444555667",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-01-30 12:15:00"
+  },
+  {
+    "name": "Hatem Kamal",
+    "email": "hatem.kamal@example.com",
+    "phone": "+201555666778",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-02-02 15:40:00"
+  },
+  {
+    "name": "Samia Wagdy",
+    "email": "samia.wagdy@example.com",
+    "phone": "+201666777889",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-02-04 13:25:00"
+  },
+  {
+    "name": "Fadi Nasser",
+    "email": "fadi.nasser@example.com",
+    "phone": "+201777888990",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-02-06 10:50:00"
+  },
+  {
+    "name": "Reem Farouk",
+    "email": "reem.farouk@example.com",
+    "phone": "+201888999001",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-02-08 14:10:00"
+  },
+  {
+    "name": "Ziad Emad",
+    "email": "ziad.emad@example.com",
+    "phone": "+201999000112",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-02-10 11:35:00"
+  },
+  {
+    "name": "Samar Ashraf",
+    "email": "samar.ashraf@example.com",
+    "phone": "+201000111223",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-02-12 16:05:00"
+  },
+  {
+    "name": "Ramez Gamal",
+    "email": "ramez.gamal@example.com",
+    "phone": "+201111222335",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-02-14 09:20:00"
+  },
+  {
+    "name": "Ghada Medhat",
+    "email": "ghada.medhat@example.com",
+    "phone": "+201222333446",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-02-16 12:45:00"
+  },
+  {
+    "name": "Essam Farid",
+    "email": "essam.farid@example.com",
+    "phone": "+201333444557",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-02-18 15:15:00"
+  },
+  {
+    "name": "Nawal Zidan",
+    "email": "nawal.zidan@example.com",
+    "phone": "+201444555668",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-02-20 13:30:00"
+  },
+  {
+    "name": "Hazem Saleh",
+    "email": "hazem.saleh@example.com",
+    "phone": "+201555666779",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-02-22 10:55:00"
+  },
+  {
+    "name": "Soha Yasser",
+    "email": "soha.yasser@example.com",
+    "phone": "+201666777880",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-02-24 14:25:00"
+  },
+  {
+    "name": "Tarek Lotfy",
+    "email": "tarek.lotfy@example.com",
+    "phone": "+201777888991",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-02-26 11:40:00"
+  },
+  {
+    "name": "Nadia Bahaa",
+    "email": "nadia.bahaa@example.com",
+    "phone": "+201888999002",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-02-28 16:10:00"
+  },
+  {
+    "name": "Magdy Refaat",
+    "email": "magdy.refaat@example.com",
+    "phone": "+201999000113",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-03-02 09:35:00"
+  },
+  {
+    "name": "Hala Moustafa",
+    "email": "hala.moustafa@example.com",
+    "phone": "+201000111224",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-03-04 13:05:00"
+  },
+  {
+    "name": "Wael Abdelaziz",
+    "email": "wael.abdelaziz@example.com",
+    "phone": "+201111222336",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-03-06 15:50:00"
+  },
+  {
+    "name": "Sonia Hamdy",
+    "email": "sonia.hamdy@example.com",
+    "phone": "+201222333447",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-03-08 12:20:00"
+  },
+  {
+    "name": "Reda Anwar",
+    "email": "reda.anwar@example.com",
+    "phone": "+201333444558",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-03-10 10:45:00"
+  },
+  {
+    "name": "Laila Sabri",
+    "email": "laila.sabri@example.com",
+    "phone": "+201444555669",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-03-12 14:15:00"
+  },
+  {
+    "name": "Hisham Galal",
+    "email": "hisham.galal@example.com",
+    "phone": "+201555666770",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-03-14 11:30:00"
+  },
+  {
+    "name": "Amal Soliman",
+    "email": "amal.soliman@example.com",
+    "phone": "+201666777881",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-03-16 16:00:00"
+  },
+  {
+    "name": "Ashraf Naguib",
+    "email": "ashraf.naguib@example.com",
+    "phone": "+201777888992",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-03-18 09:25:00"
+  },
+  {
+    "name": "Sanaa Maher",
+    "email": "sanaa.maher@example.com",
+    "phone": "+201888999003",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-03-20 13:50:00"
+  },
+  {
+    "name": "Galal Hamza",
+    "email": "galal.hamza@example.com",
+    "phone": "+201999000114",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-03-22 15:20:00"
+  },
+  {
+    "name": "Wafaa Aziz",
+    "email": "wafaa.aziz@example.com",
+    "phone": "+201000111225",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-03-24 12:40:00"
+  },
+  {
+    "name": "Nabil Saber",
+    "email": "nabil.saber@example.com",
+    "phone": "+201111222337",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-03-26 10:10:00"
+  },
+  {
+    "name": "Farida Atef",
+    "email": "farida.atef@example.com",
+    "phone": "+201222333448",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-03-28 14:35:00"
+  },
+  {
+    "name": "Mahmoud Shaker",
+    "email": "mahmoud.shaker@example.com",
+    "phone": "+201333444559",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-03-30 11:55:00"
+  },
+  {
+    "name": "Azza Ibrahim",
+    "email": "azza.ibrahim@example.com",
+    "phone": "+201444555660",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-04-01 16:25:00"
+  },
+  {
+    "name": "Sameh Barakat",
+    "email": "sameh.barakat@example.com",
+    "phone": "+201555666771",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-04-03 09:40:00"
+  },
+  {
+    "name": "Mervat Nour",
+    "email": "mervat.nour@example.com",
+    "phone": "+201666777882",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-04-05 13:15:00"
+  },
+  {
+    "name": "Ayman Gaber",
+    "email": "ayman.gaber@example.com",
+    "phone": "+201777888993",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-04-07 15:45:00"
+  },
+  {
+    "name": "Houda Fekry",
+    "email": "houda.fekry@example.com",
+    "phone": "+201888999004",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-04-09 12:10:00"
+  },
+  {
+    "name": "Alaa Mokhtar",
+    "email": "alaa.mokhtar@example.com",
+    "phone": "+201999000115",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-04-11 10:30:00"
+  },
+  {
+    "name": "Nagla Mansour",
+    "email": "nagla.mansour@example.com",
+    "phone": "+201000111226",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-04-13 14:00:00"
+  },
+  {
+    "name": "Medhat Khalifa",
+    "email": "medhat.khalifa@example.com",
+    "phone": "+201111222338",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-04-15 11:25:00"
+  },
+  {
+    "name": "Suzan Ramy",
+    "email": "suzan.ramy@example.com",
+    "phone": "+201222333449",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-04-17 16:50:00"
+  },
+  {
+    "name": "Saeed Badawy",
+    "email": "saeed.badawy@example.com",
+    "phone": "+201333444550",
+    "role": "customer",
+    "password": "password123",
+    "email_verified_at": "2024-04-19 09:15:00"
+  }
+]
